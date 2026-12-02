@@ -44,7 +44,7 @@ line-length = 79
 
 [tool.ruff.lint]
 select = ["ALL"]
-ignore = ["COM", "D1", "PLR2004", "S101", "T20"]
+ignore = ["COM", "CPY001", "D1", "PLR2004", "S101", "T20"]
 
 [tool.ruff.lint.isort]
 force-single-line = true

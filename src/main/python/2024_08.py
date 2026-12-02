@@ -23,7 +23,6 @@ class Solution(SolutionBase[Output1, Output2, Output3]):
                 return nxt * (tot - available)
             layer = thickness(layer)
             nxt += 2
-        raise ValueError
 
     def solve_2(self, priests: int, acolytes: int, available: int) -> int:
         return self.solve(

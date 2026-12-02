@@ -45,8 +45,9 @@ class Solution(SolutionBase[Output1, Output2, Output3]):
         columns = [int(s) for s in input_data[0].split(",")]
         spell = self.spell_from_wall(columns)
         return binary_search(
-            lambda v: self.wall_from_spell(spell, size=v)
-            <= 202_520_252_025_000
+            lambda v: (
+                self.wall_from_spell(spell, size=v) <= 202_520_252_025_000
+            )
         )
 
     @ec_samples(

@@ -239,9 +239,11 @@ class Solution(SolutionBase[Output1, Output2, Output3]):
                 start=(field.start, 0),
                 is_end=lambda node: node == (field.start, 1),
                 adjacent=adjacent,
-                get_cost=lambda _, nxt: 0
-                if nxt[0] == field.start
-                else int(input_data[nxt[0][0]][nxt[0][1]]),
+                get_cost=lambda _, nxt: (
+                    0
+                    if nxt[0] == field.start
+                    else int(input_data[nxt[0][0]][nxt[0][1]])
+                ),
                 limit=limit,
             )
             if 0 < cost < limit:

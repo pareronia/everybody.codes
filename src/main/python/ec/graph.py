@@ -4,12 +4,9 @@ from collections import deque
 from collections.abc import Callable
 from collections.abc import Iterator
 from queue import PriorityQueue
-from typing import TypeVar
-
-T = TypeVar("T")
 
 
-def bfs_path(
+def bfs_path[T](
     start: T,
     is_end: Callable[[T], bool],
     adjacent: Callable[[T], Iterator[T]],
@@ -38,7 +35,7 @@ def bfs_path(
     raise RuntimeError(msg)
 
 
-def bfs(
+def bfs[T](
     start: T,
     is_end: Callable[[T], bool],
     adjacent: Callable[[T], Iterator[T]],
@@ -46,7 +43,7 @@ def bfs(
     return bfs_with_cost(start, is_end, adjacent, lambda _, __: 1)
 
 
-def bfs_with_cost(
+def bfs_with_cost[T](
     start: T,
     is_end: Callable[[T], bool],
     adjacent: Callable[[T], Iterator[T]],
@@ -69,7 +66,7 @@ def bfs_with_cost(
     raise RuntimeError(msg)
 
 
-def bfs_full(
+def bfs_full[T](
     start: T,
     is_end: Callable[[T], bool],
     adjacent: Callable[[T], Iterator[T]],
@@ -93,7 +90,7 @@ def bfs_full(
     return dists
 
 
-def dijkstra(
+def dijkstra[T](
     start: T,
     is_end: Callable[[T], bool],
     adjacent: Callable[[T], Iterator[T]],
@@ -127,7 +124,7 @@ def dijkstra(
     return cost, best, path
 
 
-def prim(
+def prim[T](
     start: T, adjacent: Callable[[T], Iterator[tuple[T, int]]]
 ) -> tuple[int, set[T]]:
     q = PriorityQueue[tuple[int, T]]()
@@ -147,7 +144,7 @@ def prim(
     return total, seen
 
 
-def connected_components(
+def connected_components[T](
     nodes: set[T], adjacent: Callable[[T], Iterator[T]]
 ) -> list[set[T]]:
     components = list[set[T]]()

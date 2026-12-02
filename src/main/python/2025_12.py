@@ -114,7 +114,7 @@ class Solution(SolutionBase[Output1, Output2, Output3]):
 
         return len(
             reduce(
-                lambda seen, _: operator.ior(seen, find_best(seen)),
+                lambda seen, _: operator.ior(seen, find_best(seen)),  # type:ignore[no-untyped-call]
                 range(3),
                 set(),
             )
@@ -139,7 +139,5 @@ def main() -> None:
     solution.run(sys.argv)
 
 
-if __name__ == "__main__":
-    main()
 if __name__ == "__main__":
     main()
