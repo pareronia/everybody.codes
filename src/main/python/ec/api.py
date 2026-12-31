@@ -125,7 +125,7 @@ class API:
         answer2: ReadOnly[str]
         answer3: ReadOnly[str]
 
-    API_URL = "https://everybody.codes/api"
+    API_URL = "https://api.everybody.codes"
     ASSET_URL = "https://everybody.codes/assets"
     USER_AGENT = (
         "github:pareronia https://github.com/pareronia/everybody.codes"
@@ -224,7 +224,7 @@ class API:
         if answer is None or len(str(answer).strip()) == 0:
             submit_response = json.loads("{}")
             submit_response["error"] = RuntimeError(API.ResponseType.EMPTY)
-            return submit_response
+            return submit_response  # type:ignore[no-any-return]
         try:
             url = f"{self.API_URL}/event/{year}/quest/{day}/part/{part}/answer"
             payload = {"answer": str(answer)}
@@ -233,14 +233,14 @@ class API:
         except RuntimeError as error:
             submit_response = json.loads("{}")
             submit_response["error"] = error
-        return submit_response
+        return submit_response  # type:ignore[no-any-return]
 
     @check_online
     def get_user_stats(
         self, year: int
     ) -> dict[int, dict[int, QuestUserStats]]:
-        response = self.do_post(
-            f"{self.API_URL}/ranking/{year}/user/{self.get_id()}", {}
+        response = self.do_get(
+            f"{self.API_URL}/ranking/{year}/user/{self.get_id()}"
         )
         user_stats = dict[int, dict[int, QuestUserStats]]()
         items = response.json()
@@ -261,18 +261,14 @@ class API:
 
     @check_online
     def get_quest_stats(self, year: int) -> dict[int, dict[int, int]]:
-        response = self.do_post(f"{self.API_URL}/ranking/{year}/stats", {})
+        response = self.do_get(f"{self.API_URL}/ranking/{year}/stats")
         quest_stats = dict[int, dict[int, int]]()
         items = response.json()
-        for item in items:
-            part = int(item[1])
-            if part == 0:
-                continue
-            quest = int(item[0])
-            completed = int(item[2])
+        for i, c in enumerate(items["correct"]):
+            quest = (i // 3) + 1
             if quest not in quest_stats:
                 quest_stats[quest] = dict[int, int]()
-            quest_stats[quest][part] = completed
+            quest_stats[quest][(i % 3) + 1] = c
         return quest_stats
 
     def decrypt_text(self, cipher_text: str, key: str) -> str:
