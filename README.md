@@ -66,7 +66,7 @@
 | Quest | python3 | java | Rank | Points |
 | --- | :---: | :---: | --- | --- |
 |[1](https://everybody.codes/event/2026/quests/1)|[✓](src/main/python/2026_01.py)||&nbsp;899&nbsp;/&nbsp;&nbsp;835&nbsp;/&nbsp;&nbsp;800|&nbsp;&nbsp;-&nbsp;/&nbsp;&nbsp;&nbsp;-&nbsp;/&nbsp;&nbsp;&nbsp;-|
-|[2](https://everybody.codes/event/2026/quests/2)|||||
+|[2](https://everybody.codes/event/2026/quests/2)|[✓](src/main/python/2026_02.py)||&nbsp;742&nbsp;/&nbsp;&nbsp;657&nbsp;/&nbsp;&nbsp;615|&nbsp;&nbsp;-&nbsp;/&nbsp;&nbsp;&nbsp;-&nbsp;/&nbsp;&nbsp;&nbsp;-|
 |[3](https://everybody.codes/event/2026/quests/3)|||||
 |[4](https://everybody.codes/event/2026/quests/4)|||||
 |[5](https://everybody.codes/event/2026/quests/5)|||||
