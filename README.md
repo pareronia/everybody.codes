@@ -60,6 +60,33 @@
 |[20](https://everybody.codes/event/2025/quests/20)|[✓](src/main/python/2025_20.py)|[✓](src/main/java/com/github/pareronia/everybody_codes/Quest2025_20.java)|&nbsp;121&nbsp;/&nbsp;&nbsp;114&nbsp;/&nbsp;&nbsp;105|&nbsp;&nbsp;-&nbsp;/&nbsp;&nbsp;&nbsp;-&nbsp;/&nbsp;&nbsp;46|
 <!-- @END:Quests:2025@ -->
 
+## 2026
+
+<!-- @BEGIN:Quests:2026@ -->
+| Quest | python3 | java | Rank | Points |
+| --- | :---: | :---: | --- | --- |
+|[1](https://everybody.codes/event/2026/quests/1)|[✓](src/main/python/2026_01.py)||&nbsp;899&nbsp;/&nbsp;&nbsp;835&nbsp;/&nbsp;&nbsp;800|&nbsp;&nbsp;-&nbsp;/&nbsp;&nbsp;&nbsp;-&nbsp;/&nbsp;&nbsp;&nbsp;-|
+|[2](https://everybody.codes/event/2026/quests/2)|||||
+|[3](https://everybody.codes/event/2026/quests/3)|||||
+|[4](https://everybody.codes/event/2026/quests/4)|||||
+|[5](https://everybody.codes/event/2026/quests/5)|||||
+|[6](https://everybody.codes/event/2026/quests/6)|||||
+|[7](https://everybody.codes/event/2026/quests/7)|||||
+|[8](https://everybody.codes/event/2026/quests/8)|||||
+|[9](https://everybody.codes/event/2026/quests/9)|||||
+|[10](https://everybody.codes/event/2026/quests/10)|||||
+|[11](https://everybody.codes/event/2026/quests/11)|||||
+|[12](https://everybody.codes/event/2026/quests/12)|||||
+|[13](https://everybody.codes/event/2026/quests/13)|||||
+|[14](https://everybody.codes/event/2026/quests/14)|||||
+|[15](https://everybody.codes/event/2026/quests/15)|||||
+|[16](https://everybody.codes/event/2026/quests/16)|||||
+|[17](https://everybody.codes/event/2026/quests/17)|||||
+|[18](https://everybody.codes/event/2026/quests/18)|||||
+|[19](https://everybody.codes/event/2026/quests/19)|||||
+|[20](https://everybody.codes/event/2026/quests/20)|||||
+<!-- @END:Quests:2026@ -->
+
 ## Story 1
 
 <!-- @BEGIN:Quests:1@ -->
